@@ -4,6 +4,41 @@
   
     
     <entry>
+      <title>科研SKILL整理</title>
+      <link href="//2026-12-13-post38_%E7%A7%91%E7%A0%94SKILL%E6%95%B4%E7%90%86/"/>
+      <url>//2026-12-13-post38_%E7%A7%91%E7%A0%94SKILL%E6%95%B4%E7%90%86/</url>
+      
+        <content type="html"><![CDATA[<h2 id="一、nature-skills-一套"><a href="#一、nature-skills-一套" class="headerlink" title="一、nature-skills 一套"></a>一、nature-skills 一套</h2><p><code>Yuan1z0825/nature-skills</code>，Apache-2.0。读论文、写稿、做图、回审稿，各有一个对应技能。</p><div class="table-container"><table><thead><tr><th>Skill</th><th>干什么</th></tr></thead><tbody><tr><td>nature-academic-search</td><td>检索：多源学术检索，自带 MCP server</td></tr><tr><td>nature-reader</td><td>精读：中英对照，笔记带图注</td></tr><tr><td>nature-paper-card</td><td>精读：论文方法和结论压成一张卡片</td></tr><tr><td>nature-figure</td><td>绘图：Nature 风格多面板图，matplotlib / SVG</td></tr><tr><td>nature-data</td><td>数据：Data Availability 声明、FAIR 元数据</td></tr><tr><td>nature-writing</td><td>写作：按已有结果起草章节</td></tr><tr><td>nature-polishing</td><td>润色：中英文草稿改学术英语</td></tr><tr><td>nature-citation</td><td>引用：CNS 系格式，导出 RIS / ENW</td></tr><tr><td>nature-response</td><td>返修：逐条回审稿意见</td></tr><tr><td>nature-paper2ppt</td><td>汇报：论文转中文组会 PPTX，带讲者备注</td></tr></tbody></table></div><p><code>nature-figure</code>、<code>nature-polishing</code> 稳得最早，我平时用得最多。</p><h2 id="二、其他来源"><a href="#二、其他来源" class="headerlink" title="二、其他来源"></a>二、其他来源</h2><div class="table-container"><table><thead><tr><th>Skill</th><th>干什么</th></tr></thead><tbody><tr><td>academic-research-suite</td><td>统筹：论文全流程编排，调研、写作、模拟审稿、返修</td></tr><tr><td>scientific-brainstorming</td><td>选题：头脑风暴，把想法收窄成题目</td></tr><tr><td>literature-review</td><td>综述：把文献压成有观点的骨架</td></tr><tr><td>statistical-analysis</td><td>统计：选检验、写统计代码、出结果表</td></tr></tbody></table></div><ul><li>academic-research-suite 来自 <code>Imbad0202/academic-research-skills</code>，底下五个模块 deep-research / academic-paper / academic-paper-reviewer / academic-pipeline / experiment-agent，可以只拎一个用</li><li>scientific-brainstorming、literature-review、statistical-analysis 是社区流传的，没找到统一维护的仓库，装之前看下来源</li><li>图文里还有几个 <code>cell-</code> 前缀的（顶刊配图、矢量图、图片编辑），偏生医审美，我没核实到仓库，先不列</li></ul><h2 id="三、Antigravity-自带的"><a href="#三、Antigravity-自带的" class="headerlink" title="三、Antigravity 自带的"></a>三、Antigravity 自带的</h2><p>Scientific Literature 插件里现成有，不用装：</p><ul><li>Paper Finder：去开放仓库找 PDF、XML、图件和补充材料</li><li>Dataset Curator：从正文、图表、补充材料抽数据，能回链到原文位置</li><li>Citation Checker：查文献是否真实存在、是否真的支撑文中那句话</li></ul><p>后两个我用得多。</p><h2 id="四、安装"><a href="#四、安装" class="headerlink" title="四、安装"></a>四、安装</h2><p>直接跟智能体说：</p><blockquote><p>帮我安装这个 skill：<a href="https://github.com/Yuan1z0825/nature-skills">https://github.com/Yuan1z0825/nature-skills</a></p></blockquote><p>或者自己敲：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 看有哪些可装的</span></span><br><span class="line">npx skills add Yuan1z0825/nature-skills --list</span><br><span class="line"></span><br><span class="line"><span class="comment"># 只装一个</span></span><br><span class="line">npx skills add Yuan1z0825/nature-skills --skill nature-academic-search</span><br><span class="line"></span><br><span class="line"><span class="comment"># 全量</span></span><br><span class="line">npx skills add Yuan1z0825/nature-skills --global --agent codex --skill <span class="string">&#x27;*&#x27;</span> --<span class="built_in">yes</span> --copy</span><br></pre></td></tr></table></figure><p>Claude Code 是 <code>/plugin marketplace add</code> 加 <code>/plugin install</code>。</p><p>装完要开新会话才会加载。skill 按描述文本匹配触发，装太多会互相干扰，按阶段留三五个就行。</p><p>我第一次试的是 <code>nature-paper2ppt</code>，把一篇读过的论文丢进去转组会 PPT，标准化程度高，容易看出值不值。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> AI </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Agent </tag>
+            
+            <tag> Skill </tag>
+            
+            <tag> 科研 </tag>
+            
+            <tag> Antigravity </tag>
+            
+            <tag> 文献检索 </tag>
+            
+            <tag> 学术写作 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>记一下 AI Infra 里的 TTFT 和 TPOT</title>
       <link href="//2026-11-18-post37_%E8%AE%B0%E4%B8%80%E4%B8%8B%20AI%20Infra%20%E9%87%8C%E7%9A%84%20TTFT%20%E5%92%8C%20TPOT/"/>
       <url>//2026-11-18-post37_%E8%AE%B0%E4%B8%80%E4%B8%8B%20AI%20Infra%20%E9%87%8C%E7%9A%84%20TTFT%20%E5%92%8C%20TPOT/</url>
